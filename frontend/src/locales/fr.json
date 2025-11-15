@@ -1,0 +1,272 @@
+{
+  "brand": {
+    "name": "Yala Tracker",
+    "tagline": "Système de suivi de véhicules",
+    "subtitle": "Solution professionnelle de suivi GPS pour véhicules"
+  },
+  "language": {
+    "label": "Langue",
+    "english": "Anglais",
+    "french": "Français",
+    "arabic": "Arabe"
+  },
+  "common": {
+    "loading": "Chargement…",
+    "loadingDashboard": "Chargement du tableau de bord...",
+    "loadingMap": "Chargement de la carte...",
+    "loadingVehicles": "Chargement des véhicules...",
+    "loadingPlayback": "Chargement des données…",
+    "noDevices": "Aucun appareil ajouté pour le moment",
+    "viewOnMap": "Voir sur la carte →",
+    "addFirstDevice": "Ajouter votre premier appareil",
+    "statusOnline": "en ligne",
+    "statusOffline": "hors ligne",
+    "kmh": "{{value}} km/h",
+    "lastUpdate": "Dernière mise à jour :",
+    "deviceSerial": "Numéro de série :",
+    "coordinates": "Lat {{lat}}, Lon {{lon}}",
+    "speed": "Vitesse",
+    "battery": "Batterie",
+    "ignition": "Contact",
+    "engine": "Moteur",
+    "gsm": "GSM",
+    "gps": "GPS",
+    "satellites": "Satellites",
+    "altitude": "Altitude",
+    "heading": "Cap",
+    "location": "Localisation",
+    "timestamp": "Horodatage",
+    "watchHelp": "appuyez sur h + Entrée pour afficher l’aide",
+    "optional": "Facultatif"
+  },
+  "nav": {
+    "dashboard": "Tableau de bord",
+    "map": "Carte en direct",
+    "playback": "Lecture",
+    "vehicles": "Véhicules",
+    "settings": "Paramètres",
+    "logout": "Déconnexion",
+    "features": "Fonctionnalités",
+    "solutions": "Solutions",
+    "about": "À propos"
+  },
+  "auth": {
+    "signInTitle": "Connexion",
+    "signInButton": "Se connecter",
+    "signInSubmitting": "Connexion...",
+    "signUpTitle": "Créer un compte",
+    "signUpButton": "Créer un compte",
+    "signUpSubmitting": "Création du compte...",
+    "emailLabel": "Adresse e-mail",
+    "emailPlaceholder": "vous@example.com",
+    "passwordLabel": "Mot de passe",
+    "passwordPlaceholder": "••••••••",
+    "confirmPasswordLabel": "Confirmer le mot de passe",
+    "fullNameLabel": "Nom complet",
+    "fullNamePlaceholder": "Jean Dupont",
+    "haveAccount": "Vous avez déjà un compte ?",
+    "needAccount": "Vous n’avez pas de compte ?",
+    "signInLink": "Se connecter",
+    "signUpLink": "S’inscrire"
+  },
+  "dashboard": {
+    "title": "Tableau de bord",
+    "welcome": "Bienvenue sur Yala Tracker, système de suivi de véhicules",
+    "stats": {
+      "total": "Véhicules au total",
+      "online": "En ligne",
+      "offline": "Hors ligne",
+      "moving": "En mouvement"
+    },
+    "actions": {
+      "mapTitle": "Voir la carte en direct",
+      "mapDescription": "Suivez tous les véhicules en temps réel sur la carte",
+      "vehiclesTitle": "Gérer les véhicules",
+      "vehiclesDescription": "Consultez et gérez tous vos véhicules enregistrés",
+      "addTitle": "Ajouter un appareil",
+      "addDescription": "Enregistrez un nouveau traceur GPS"
+    },
+    "recent": {
+      "title": "Activité récente",
+      "none": "Aucun appareil enregistré pour le moment"
+    }
+  },
+  "map": {
+    "title": "Carte en direct",
+    "subtitle": "Suivi des véhicules en temps réel • {{count}} appareil(s) actif(s)",
+    "addDeviceCta": "Ajouter votre premier appareil",
+    "openSettings": "Ajouter votre premier appareil",
+    "vehicleSpeed": "🚗 {{speed}} km/h",
+    "vehicleBattery": "🔋 {{battery}}%",
+    "vehicleIgnition": "🔑 {{state}}",
+    "vehicleEngine": "⚙️ {{state}}"
+  },
+  "vehicles": {
+    "title": "Véhicules",
+    "subtitle": "Gérez vos appareils de suivi GPS",
+    "addDeviceButton": "+ Ajouter un appareil",
+    "emptyTitle": "Aucun véhicule",
+    "emptyDescription": "Commencez par ajouter votre premier appareil de suivi GPS",
+    "speed": "Vitesse :",
+    "battery": "🔋 Batterie :",
+    "ignition": "🔑 Contact :",
+    "engine": "⚙️ Moteur :",
+    "gsm": "📶 Signal GSM :",
+    "gps": "🛰️ Signal GPS :",
+    "satellites": "🛰️ Satellites :",
+    "altitude": "⛰️ Altitude :",
+    "latitude": "Latitude :",
+    "longitude": "Longitude :",
+    "lastUpdate": "Dernière mise à jour :",
+    "statusGuide": "📡 Guide d’état des appareils",
+    "statusOnline": "En ligne : l’appareil envoie des données GPS",
+    "statusOffline": "Hors ligne : aucune mise à jour récente",
+    "statusMoving": "En mouvement : vitesse supérieure à 5 km/h",
+    "deleteConfirm": "Voulez-vous vraiment supprimer cet appareil ?",
+    "noLocation": "Aucune donnée de localisation pour le moment"
+  },
+  "settings": {
+    "title": "Paramètres",
+    "subtitle": "Gérez votre compte et vos appareils",
+    "profile": {
+      "title": "Profil utilisateur",
+      "name": "Nom",
+      "email": "E-mail",
+      "comingSoon": "Modification du profil bientôt disponible"
+    },
+    "add": {
+      "title": "Ajouter un nouvel appareil",
+      "serialLabel": "Numéro de série / IMEI",
+      "serialHelp": "Identifiant unique de votre traceur GPS. IMEI (15 chiffres) ou alphanumérique majuscule (8-20).",
+      "nameLabel": "Nom de l’appareil",
+      "nameHelp": "Nom convivial pour identifier ce véhicule",
+      "simLabel": "Numéro de carte SIM",
+      "simHelp": "Facultatif : l’indicatif et le numéro local seront enregistrés comme une seule valeur.",
+      "submit": "Ajouter l’appareil",
+      "submitting": "Ajout de l’appareil...",
+      "success": "Appareil ajouté avec succès !",
+      "deviceKeyLabel": "Clé de l’appareil (à conserver !) :",
+      "successHint": "Configurez votre traceur GPS avec cette clé pour commencer à envoyer des données."
+    },
+    "guide": {
+      "title": "📋 Guide de configuration du traceur GPS",
+      "step1Title": "Étape 1 : Ajouter l’appareil",
+      "step1Body": "Utilisez le formulaire ci-dessus pour enregistrer votre traceur GPS. Vous recevrez une clé unique.",
+      "step2Title": "Étape 2 : Configurer votre traceur",
+      "step2Body": "Configurez votre traceur GPS physique avec les paramètres suivants :",
+      "step3Title": "Étape 3 : Tester avec curl",
+      "step3Body": "Test basique (champs minimum requis) :",
+      "step3BodyFull": "Test complet (tous les champs disponibles) :",
+      "jsonTitle": "Format du corps JSON",
+      "jsonRequired": "Champs obligatoires :",
+      "jsonOptional": "Champs optionnels (télémétrie étendue) :",
+      "tip": "La plupart des traceurs GPS modernes prennent en charge HTTP POST avec en-têtes personnalisés. Vérifiez le manuel pour les options « HTTP POST » ou « Serveur personnalisé »."
+    }
+  },
+  "playback": {
+    "title": "Lecture d’itinéraire",
+    "subtitle": "Rejouez l’activité d’un véhicule sur une période donnée. Sélectionnez un appareil et une plage horaire, puis lancez la lecture.",
+    "deviceLabel": "Appareil",
+    "startLabel": "Début",
+    "endLabel": "Fin",
+    "loadHistory": "Charger l’historique",
+    "noDevice": "Sélectionnez un appareil pour charger l’historique",
+    "invalidDates": "Les dates de début et de fin doivent être valides",
+    "invalidRange": "L’heure de début doit être antérieure à l’heure de fin",
+    "noPoints": "Aucun point GPS pour la plage horaire choisie",
+    "play": "Lecture",
+    "pause": "Pause",
+    "reset": "Réinitialiser",
+    "speed": "Vitesse :",
+    "summaryTitle": "Résumé de la lecture",
+    "summaryHint": "Chargez un trajet pour voir la distance, les arrêts et la durée d’arrêt.",
+    "totalPoints": "Nombre de points",
+    "distance": "Distance",
+    "stops": "Arrêts",
+    "stoppedTime": "Temps à l’arrêt",
+    "startPoint": "Départ",
+    "endPoint": "Arrivée",
+    "pointDetails": "Détails du point",
+    "tipsTitle": "Astuces pour une meilleure lecture",
+    "tipShortRange": "Choisissez des plages plus courtes pour une animation fluide.",
+    "tipSpeed": "Augmentez la vitesse de lecture après le chargement des points.",
+    "tipSlider": "Utilisez le curseur pour aller directement à un point enregistré."
+  },
+  "home": {
+    "hero": {
+      "title": "Débloquez la télématique.",
+      "titleHighlight": "Continuez à avancer.",
+      "subtitle": "Permettre aux entreprises et aux développeurs de créer, personnaliser et mettre à l'échelle rapidement des applications GPS et télématiques.",
+      "getStarted": "Commencer",
+      "learnMore": "En savoir plus"
+    },
+    "features": {
+      "title": "Fonctionnalités puissantes",
+      "subtitle": "Tout ce dont vous avez besoin pour un suivi complet des véhicules",
+      "realTimeTracking": {
+        "title": "Suivi en temps réel",
+        "description": "Surveillez vos véhicules et actifs en temps réel avec des mises à jour de localisation GPS précises."
+      },
+      "routePlayback": {
+        "title": "Lecture d'itinéraire",
+        "description": "Examinez les itinéraires historiques et analysez les modèles de mouvement des véhicules avec une lecture détaillée."
+      },
+      "deviceManagement": {
+        "title": "Gestion des appareils",
+        "description": "Ajoutez, configurez et gérez facilement plusieurs appareils de suivi GPS depuis un tableau de bord unique."
+      },
+      "speedMonitoring": {
+        "title": "Surveillance de la vitesse",
+        "description": "Recevez des alertes instantanées sur les excès de vitesse, les ralentissements excessifs et les comportements de conduite dangereux."
+      },
+      "multiDeviceSupport": {
+        "title": "Support multi-appareils",
+        "description": "Compatible avec divers traceurs GPS, y compris les appareils utilisant le protocole GT06 comme le TK303G."
+      },
+      "mobileReady": {
+        "title": "Prêt pour mobile",
+        "description": "Accédez à votre tableau de bord de suivi depuis n'importe quel appareil avec notre interface web responsive."
+      }
+    },
+    "solutions": {
+      "title": "Solutions pour tous les besoins",
+      "subtitle": "Solutions de suivi adaptées à différentes industries et cas d'usage",
+      "fleetManagement": {
+        "title": "Gestion de flotte",
+        "description": "Optimisez les opérations de votre flotte avec le suivi en temps réel, l'optimisation d'itinéraire et la surveillance du comportement des conducteurs."
+      },
+      "assetTracking": {
+        "title": "Suivi des actifs",
+        "description": "Suivez les actifs précieux, équipements et cargaisons avec une surveillance de localisation précise et des alertes de géorepérage."
+      },
+      "personalVehicles": {
+        "title": "Véhicules personnels",
+        "description": "Surveillez vos véhicules personnels, voitures familiales ou motos avec des fonctionnalités de suivi et de sécurité faciles à utiliser."
+      }
+    },
+    "about": {
+      "title": "À propos de Yala Tracker",
+      "subtitle": "Suivi GPS professionnel simplifié",
+      "paragraph1": "Yala Tracker est une plateforme complète de suivi de véhicules conçue pour aider les entreprises et les particuliers à surveiller leurs véhicules et actifs en temps réel. Construite avec une technologie moderne et un design convivial, notre plateforme offre tout ce dont vous avez besoin pour un suivi GPS efficace.",
+      "paragraph2": "Que vous gériez une flotte de véhicules de livraison, suiviez des voitures d'entreprise ou surveilliez des véhicules personnels, Yala Tracker offre des fonctionnalités puissantes incluant des mises à jour de localisation en temps réel, la lecture d'itinéraire, la surveillance de la vitesse et le support multi-appareils.",
+      "paragraph3": "Notre plateforme prend en charge divers appareils de suivi GPS, y compris les appareils utilisant le protocole GT06 comme le TK303G, facilitant l'intégration avec votre matériel existant. Commencez dès aujourd'hui et découvrez la puissance du suivi professionnel de véhicules.",
+      "stats": {
+        "monitoring": "24/7",
+        "monitoringLabel": "Surveillance en temps réel",
+        "secure": "100%",
+        "secureLabel": "Sécurisé et fiable",
+        "easy": "Facile",
+        "easyLabel": "Configuration et utilisation"
+      }
+    },
+    "cta": {
+      "title": "Prêt à commencer ?",
+      "subtitle": "Commencez à suivre vos véhicules dès aujourd'hui avec Yala Tracker",
+      "button": "Créer un compte gratuit"
+    },
+    "footer": {
+      "copyright": "© 2024 Yala Tracker. Tous droits réservés."
+    }
+  }
+}
+

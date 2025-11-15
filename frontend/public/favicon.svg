@@ -1,0 +1,15 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <!-- Simplified logo for favicon -->
+  <!-- GPS Pin -->
+  <path d="M 10 6 L 10 26 L 4 32 L 16 32 Z" fill="#10b981"/>
+  <circle cx="10" cy="16" r="4" fill="white"/>
+  
+  <!-- Car with stripes -->
+  <rect x="20" y="18" width="28" height="14" rx="3" fill="white" stroke="#14b8a6" stroke-width="1"/>
+  <rect x="26" y="18" width="16" height="6" fill="#14b8a6"/>
+  
+  <!-- Satellite -->
+  <rect x="48" y="8" width="8" height="5" rx="1" fill="#6b7280"/>
+  <rect x="46" y="9" width="1.5" height="3" fill="#9ca3af"/>
+  <rect x="56.5" y="9" width="1.5" height="3" fill="#9ca3af"/>
+</svg>

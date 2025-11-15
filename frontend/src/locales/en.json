@@ -1,0 +1,272 @@
+{
+  "brand": {
+    "name": "Yala Tracker",
+    "tagline": "Vehicle Tracking System",
+    "subtitle": "Professional GPS vehicle tracking solution"
+  },
+  "language": {
+    "label": "Language",
+    "english": "English",
+    "french": "French",
+    "arabic": "Arabic"
+  },
+  "common": {
+    "loading": "Loading…",
+    "loadingDashboard": "Loading dashboard...",
+    "loadingMap": "Loading map...",
+    "loadingVehicles": "Loading vehicles...",
+    "loadingPlayback": "Loading data…",
+    "noDevices": "No devices added yet",
+    "viewOnMap": "View on Map →",
+    "addFirstDevice": "Add Your First Device",
+    "statusOnline": "online",
+    "statusOffline": "offline",
+    "kmh": "{{value}} km/h",
+    "lastUpdate": "Last update:",
+    "deviceSerial": "Serial:",
+    "coordinates": "Lat {{lat}}, Lon {{lon}}",
+    "speed": "Speed",
+    "battery": "Battery",
+    "ignition": "Ignition",
+    "engine": "Engine",
+    "gsm": "GSM",
+    "gps": "GPS",
+    "satellites": "Satellites",
+    "altitude": "Altitude",
+    "heading": "Heading",
+    "location": "Location",
+    "timestamp": "Timestamp",
+    "watchHelp": "press h + enter to show help",
+    "optional": "Optional"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "map": "Live Map",
+    "playback": "Playback",
+    "vehicles": "Vehicles",
+    "settings": "Settings",
+    "logout": "Logout",
+    "features": "Features",
+    "solutions": "Solutions",
+    "about": "About"
+  },
+  "auth": {
+    "signInTitle": "Sign In",
+    "signInButton": "Sign In",
+    "signInSubmitting": "Signing in...",
+    "signUpTitle": "Create Account",
+    "signUpButton": "Create Account",
+    "signUpSubmitting": "Creating account...",
+    "emailLabel": "Email Address",
+    "emailPlaceholder": "you@example.com",
+    "passwordLabel": "Password",
+    "passwordPlaceholder": "••••••••",
+    "confirmPasswordLabel": "Confirm Password",
+    "fullNameLabel": "Full Name",
+    "fullNamePlaceholder": "John Doe",
+    "haveAccount": "Already have an account?",
+    "needAccount": "Don't have an account?",
+    "signInLink": "Sign in",
+    "signUpLink": "Sign up"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Welcome to Yala Tracker Vehicle Tracking System",
+    "stats": {
+      "total": "Total Vehicles",
+      "online": "Online",
+      "offline": "Offline",
+      "moving": "Moving"
+    },
+    "actions": {
+      "mapTitle": "View Live Map",
+      "mapDescription": "Track all vehicles in real-time on the map",
+      "vehiclesTitle": "Manage Vehicles",
+      "vehiclesDescription": "View and manage all your registered vehicles",
+      "addTitle": "Add Device",
+      "addDescription": "Register a new GPS tracking device"
+    },
+    "recent": {
+      "title": "Recent Activity",
+      "none": "No devices registered yet"
+    }
+  },
+  "map": {
+    "title": "Live Map",
+    "subtitle": "Real-time vehicle tracking • {{count}} active device(s)",
+    "addDeviceCta": "Add Your First Device",
+    "openSettings": "Add Your First Device",
+    "vehicleSpeed": "🚗 {{speed}} km/h",
+    "vehicleBattery": "🔋 {{battery}}%",
+    "vehicleIgnition": "🔑 {{state}}",
+    "vehicleEngine": "⚙️ {{state}}"
+  },
+  "vehicles": {
+    "title": "Vehicles",
+    "subtitle": "Manage your GPS tracking devices",
+    "addDeviceButton": "+ Add Device",
+    "emptyTitle": "No vehicles yet",
+    "emptyDescription": "Get started by adding your first GPS tracking device",
+    "speed": "Speed:",
+    "battery": "🔋 Battery:",
+    "ignition": "🔑 Ignition:",
+    "engine": "⚙️ Engine:",
+    "gsm": "📶 GSM Signal:",
+    "gps": "🛰️ GPS Signal:",
+    "satellites": "🛰️ Satellites:",
+    "altitude": "⛰️ Altitude:",
+    "latitude": "Latitude:",
+    "longitude": "Longitude:",
+    "lastUpdate": "Last update:",
+    "statusGuide": "📡 Device Status Guide",
+    "statusOnline": "Online: Device is actively sending GPS data",
+    "statusOffline": "Offline: No recent updates received from device",
+    "statusMoving": "Moving: Vehicle speed is greater than 5 km/h",
+    "deleteConfirm": "Are you sure you want to delete this device?",
+    "noLocation": "No location data yet"
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Manage your account and devices",
+    "profile": {
+      "title": "User Profile",
+      "name": "Name",
+      "email": "Email",
+      "comingSoon": "Profile editing coming soon"
+    },
+    "add": {
+      "title": "Add New Device",
+      "serialLabel": "Device Serial / IMEI",
+      "serialHelp": "Unique identifier from your GPS tracker device. IMEI (15 digits) or uppercase alphanumeric (8-20).",
+      "nameLabel": "Device Name",
+      "nameHelp": "Friendly name to identify this vehicle",
+      "simLabel": "SIM Card Number",
+      "simHelp": "Optional: Country code + local number will be saved as one value.",
+      "submit": "Add Device",
+      "submitting": "Adding Device...",
+      "success": "Device added successfully!",
+      "deviceKeyLabel": "Device Key (Save this!):",
+      "successHint": "Configure your GPS tracker with this key to start sending data."
+    },
+    "guide": {
+      "title": "📋 GPS Tracker Configuration Guide",
+      "step1Title": "Step 1: Add Device",
+      "step1Body": "Use the form above to register your GPS tracker. You'll receive a unique device key.",
+      "step2Title": "Step 2: Configure Your Tracker",
+      "step2Body": "Configure your physical GPS tracker with these settings:",
+      "step3Title": "Step 3: Test with curl",
+      "step3Body": "Basic test (minimum required fields):",
+      "step3BodyFull": "Full telemetry test (all available fields):",
+      "jsonTitle": "JSON Body Format",
+      "jsonRequired": "Required Fields:",
+      "jsonOptional": "Optional Fields (Extended Telemetry):",
+      "tip": "Most modern GPS trackers support HTTP POST with custom headers. Check your device manual for \"HTTP POST\" or \"Custom Server\" configuration options."
+    }
+  },
+  "playback": {
+    "title": "Route Playback",
+    "subtitle": "Replay vehicle activity for a specific time range. Select a device and timeframe, then press Play.",
+    "deviceLabel": "Device",
+    "startLabel": "Start",
+    "endLabel": "End",
+    "loadHistory": "Load History",
+    "noDevice": "Select a device to load history",
+    "invalidDates": "Start and end must be valid dates",
+    "invalidRange": "Start time must be before end time",
+    "noPoints": "No GPS points found for the selected time range",
+    "play": "Play",
+    "pause": "Pause",
+    "reset": "Reset",
+    "speed": "Speed:",
+    "summaryTitle": "Playback summary",
+    "summaryHint": "Load a route to see trip metrics such as distance, stops, and stop time.",
+    "totalPoints": "Total points",
+    "distance": "Distance",
+    "stops": "Stops",
+    "stoppedTime": "Stopped time",
+    "startPoint": "Start",
+    "endPoint": "End",
+    "pointDetails": "Point details",
+    "tipsTitle": "Tips for better playback",
+    "tipShortRange": "Select shorter time ranges for smoother animation.",
+    "tipSpeed": "Increase playback speed once the points load successfully.",
+    "tipSlider": "Use the slider to jump to any recorded position."
+  },
+  "home": {
+    "hero": {
+      "title": "Unlock telematics.",
+      "titleHighlight": "Keep moving.",
+      "subtitle": "Empowering businesses and developers to rapidly build, customize, and scale GPS and telematics applications.",
+      "getStarted": "Get started",
+      "learnMore": "Learn more"
+    },
+    "features": {
+      "title": "Powerful Features",
+      "subtitle": "Everything you need for comprehensive vehicle tracking",
+      "realTimeTracking": {
+        "title": "Real-time Tracking",
+        "description": "Monitor your vehicles and assets in real-time with precise GPS location updates."
+      },
+      "routePlayback": {
+        "title": "Route Playback",
+        "description": "Review historical routes and analyze vehicle movement patterns with detailed playback."
+      },
+      "deviceManagement": {
+        "title": "Device Management",
+        "description": "Easily add, configure, and manage multiple GPS tracking devices from one dashboard."
+      },
+      "speedMonitoring": {
+        "title": "Speed Monitoring",
+        "description": "Get instant alerts on speeding, excessive idling, and unsafe driving behaviors."
+      },
+      "multiDeviceSupport": {
+        "title": "Multi-Device Support",
+        "description": "Compatible with various GPS trackers including GT06 protocol devices like TK303G."
+      },
+      "mobileReady": {
+        "title": "Mobile Ready",
+        "description": "Access your tracking dashboard from any device with our responsive web interface."
+      }
+    },
+    "solutions": {
+      "title": "Solutions for Every Need",
+      "subtitle": "Tailored tracking solutions for different industries and use cases",
+      "fleetManagement": {
+        "title": "Fleet Management",
+        "description": "Optimize your fleet operations with real-time tracking, route optimization, and driver behavior monitoring."
+      },
+      "assetTracking": {
+        "title": "Asset Tracking",
+        "description": "Keep track of valuable assets, equipment, and cargo with precise location monitoring and geofencing alerts."
+      },
+      "personalVehicles": {
+        "title": "Personal Vehicles",
+        "description": "Monitor your personal vehicles, family cars, or motorcycles with easy-to-use tracking and security features."
+      }
+    },
+    "about": {
+      "title": "About Yala Tracker",
+      "subtitle": "Professional GPS tracking made simple",
+      "paragraph1": "Yala Tracker is a comprehensive vehicle tracking platform designed to help businesses and individuals monitor their vehicles and assets in real-time. Built with modern technology and user-friendly design, our platform provides everything you need for effective GPS tracking.",
+      "paragraph2": "Whether you're managing a fleet of delivery vehicles, tracking company cars, or monitoring personal vehicles, Yala Tracker offers powerful features including real-time location updates, route playback, speed monitoring, and multi-device support.",
+      "paragraph3": "Our platform supports various GPS tracking devices including GT06 protocol devices like TK303G, making it easy to integrate with your existing hardware. Get started today and experience the power of professional vehicle tracking.",
+      "stats": {
+        "monitoring": "24/7",
+        "monitoringLabel": "Real-time Monitoring",
+        "secure": "100%",
+        "secureLabel": "Secure & Reliable",
+        "easy": "Easy",
+        "easyLabel": "Setup & Use"
+      }
+    },
+    "cta": {
+      "title": "Ready to get started?",
+      "subtitle": "Start tracking your vehicles today with Yala Tracker",
+      "button": "Create free account"
+    },
+    "footer": {
+      "copyright": "© 2024 Yala Tracker. All rights reserved."
+    }
+  }
+}
+
